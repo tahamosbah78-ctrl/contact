@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CardArena | منصة الكروت الرقمية</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background:#f4f6f8;
+    margin:0;
+    direction: rtl;
+}
+header {
+    background:#111827;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+header h1 {
+    margin:0;
+    font-size:28px;
+}
+header p {
+    margin:5px 0 0;
+    color:#9ca3af;
+}
+
+.container {
+    padding:15px;
+}
+
+.platform {
+    background:#fff;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.platform h2 {
+    margin:0;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.platform img {
+    width:60px;
+}
+
+.items {
+    display:none;
+    margin-top:15px;
+}
+
+.item {
+    border:1px solid #e5e7eb;
+    border-radius:10px;
+    padding:10px;
+    margin-bottom:10px;
+    background:#fafafa;
+}
+
+.item h4 {
+    margin:0 0 5px;
+}
+
+.price {
+    color:#ef4444;
+    font-weight:bold;
+}
+
+.whatsapp {
+    background:#25D366;
+    color:white;
+    padding:15px;
+    text-align:center;
+    margin:20px;
+    border-radius:10px;
+    font-size:18px;
+}
+
+.whatsapp a {
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+footer {
+    text-align:center;
+    padding:15px;
+    color:#6b7280;
+    font-size:14px;
+}
+</style>
+
+<script>
+function toggle(id){
+    const el = document.getElementById(id);
+    el.style.display = el.style.display === "block" ? "none" : "block";
+}
+
+/* ⚙️ سعر الصرف (مخفي – عدله يوميًا) */
+let exchangeRate = 0; // 1 دولار = ؟ دينار ليبي
+</script>
+
+</head>
+<body>
+
+<header>
+<h1>CardArena</h1>
+<p>منصة بيع الكروت الرقمية</p>
+</header>
+
+<div class="container">
+
+<!-- Free Fire -->
+<div class="platform">
+<h2 onclick="toggle('ff')">
+Free Fire
+<img src="https://via.placeholder.com/60?text=FF">
+</h2>
+<div class="items" id="ff">
+<div class="item"><h4>Free Fire 100 Diamonds</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Free Fire 200 Diamonds</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Free Fire 500 Diamonds</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Free Fire 1080 + 108 Diamonds</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Free Fire 100 + 10 Diamonds</h4><div class="price">— دينار ليبي</div></div>
+</div>
+</div>
+
+<!-- PUBG -->
+<div class="platform">
+<h2 onclick="toggle('pubg')">
+PUBG Mobile
+<img src="https://via.placeholder.com/60?text=PUBG">
+</h2>
+<div class="items" id="pubg">
+<div class="item"><h4>PUBG Mobile 60 UC</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PUBG Mobile 300 + 25 UC</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PUBG Mobile 600 + 60 UC</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PUBG Mobile 1500 + 300 UC</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PUBG Mobile 3000 + 850 UC</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PUBG Mobile 6000 + 2100 UC</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PUBG Mobile 12000 + 4200 UC</h4><div class="price">— دينار ليبي</div></div>
+</div>
+</div>
+
+<!-- Steam -->
+<div class="platform">
+<h2 onclick="toggle('steam')">
+Steam
+<img src="https://via.placeholder.com/60?text=Steam">
+</h2>
+<div class="items" id="steam">
+<div class="item"><h4>Steam $5</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Steam $10</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Steam $20</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Steam $25</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Steam $30</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Steam $50</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>Steam $100</h4><div class="price">— دينار ليبي</div></div>
+</div>
+</div>
+
+<!-- PlayStation -->
+<div class="platform">
+<h2 onclick="toggle('ps')">
+PlayStation
+<img src="https://via.placeholder.com/60?text=PS">
+</h2>
+<div class="items" id="ps">
+<div class="item"><h4>PlayStation $10</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PlayStation $25</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PlayStation $50</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PlayStation $75</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PlayStation $100</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PlayStation $150</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PlayStation $200</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>PlayStation $250</h4><div class="price">— دينار ليبي</div></div>
+</div>
+</div>
+
+<!-- iTunes -->
+<div class="platform">
+<h2 onclick="toggle('itunes')">
+iTunes
+<img src="https://via.placeholder.com/60?text=iTunes">
+</h2>
+<div class="items" id="itunes">
+<div class="item"><h4>iTunes $2</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $5</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $10</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $20</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $25</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $50</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $100</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $150</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $200</h4><div class="price">— دينار ليبي</div></div>
+<div class="item"><h4>iTunes $250</h4><div class="price">— دينار ليبي</div></div>
+</div>
+</div>
+
+</div>
+
+<div class="whatsapp">
+<a href="https://wa.me/218920374329" target="_blank">
+📞 تواصل معنا عبر واتساب
+</a>
+</div>
+
+<footer>
+© CardArena – جميع الكروت رقمية وأصلية
+</footer>
+
+</body>
+</html>
